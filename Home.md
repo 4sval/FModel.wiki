@@ -3,20 +3,20 @@ Everyone is welcome to edit and improve the wiki!
 
 ## General
 * [Installing FModel](https://github.com/4sval/FModel/wiki/Installing-FModel)
-* [Getting Started](https://example.com/)
-* [Settings Explanation](https://example.com/)
-* [Frequently Asked Questions (FAQ)](https://example.com/)
+* [Getting Started](https://github.com/4sval/FModel/wiki/Getting-Started)
+* [Settings Explanation]()
+* [Frequently Asked Questions (FAQ)]()
 
 ## Usage
-* [AES Keys](https://example.com/)
-* [Loading Game Archives](https://example.com/)
-* [Package Translation](https://example.com/)
-* [Virtual Paths](https://example.com/)
+* [AES Encryption Keys]()
+* [Loading Game Archives]()
+* [Package Translation]()
+* [Virtual Paths]()
 
 ## Troubleshooting
-* [Common Errors](https://example.com/)
+* [Common Errors]()
 * [Discord Server](https://fmodel.app/discord)
 
 ## Development
-* [Coding style](https://example.com/)
-* [Contributing](https://example.com/)
+* [Coding style]()
+* [Contributing]()
