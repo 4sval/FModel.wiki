@@ -65,4 +65,4 @@ In order to see packages' properties, you have at your disposal **up to 25 tabs*
 ### Animation
 
 ## Console
-A little panel to display warnings, errors, and other information about what FModel does in the background. There is much more information in log files but **less is more**, so here you go. If needed, _you can close this panel_ but we do not recommend doing so as you won't be able to see, if any, the cause of issues.
+A little panel to **display warnings, errors, and other information** about what FModel does in the background. There is much more information in log files but _less is more_, so here you go. If needed, you can close this panel but we do not recommend doing so as you won't be able to see, if any, the cause of issues.
