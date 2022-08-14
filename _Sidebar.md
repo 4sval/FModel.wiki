@@ -1,5 +1,5 @@
 ## General
-* [Installing FModel](https://example.com/)
+* [Installing FModel](https://github.com/4sval/FModel/wiki/Installing-FModel)
 * [Getting Started](https://example.com/)
 * [Settings Explanation](https://example.com/)
 * [Frequently Asked Questions (FAQ)](https://example.com/)
