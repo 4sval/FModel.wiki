@@ -67,7 +67,7 @@ Packages are made out of multiple exports that will all be displayed here and de
 - ![#F78C6C](https://via.placeholder.com/15/F78C6C/F78C6C.png) Represents an object value as a number
 - ![#61AFEF](https://via.placeholder.com/15/61AFEF/61AFEF.png) Represents an object value as a boolean
 
-With a <kbd>Right Click</kbd> on the tab, you can open a dedicated window where you will be able to fold/unfold the data. Keyboard shortcuts are as follow:
+With a <kbd>Double Left Click</kbd> on the tab, you can open a dedicated window where you will be able to fold/unfold the data. Keyboard shortcuts are as follow:
 - <kbd>Ctrl</kbd><kbd>K</kbd><kbd>J</kbd> to unfold all regions
 - <kbd>Ctrl</kbd><kbd>K</kbd><kbd>L</kbd> to toggle fold the region your mouse cursor is in
 - <kbd>Ctrl</kbd><kbd>K</kbd><kbd>0-9</kbd> to toggle fold a region by its index
@@ -81,6 +81,8 @@ A package that triggers the Audio Player (AD) is a package that holds audio. Sup
 2. The second panel displays **a timeline to seek to a position** in your currently playing audio file. But most importantly, it contains an audio spectrum just so you don't get bored while listening to your favorite audio files.
 
 Each individual audio file or the whole playlist can be saved with a <kbd>Right Click</kbd> on any of the files in your playlist.
+
+![image](https://user-images.githubusercontent.com/26126862/184900761-fb60976d-10ff-4dd9-9bb0-72a7d10ae63e.png)
 
 ### Mesh
 ### Material
