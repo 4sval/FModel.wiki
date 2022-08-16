@@ -49,10 +49,10 @@ This view will display your game archives, whether they are encrypted or not. **
 You can choose to load a single archive, several or all of them, but also compare 2 states and only show new or modified packages. If you choose to compare, you will need a [backup file]() older than the state of your current game archives.
 
 ### Folders
-This view will display your archives folder tree structure. You can open folders by either clicking the arrow next to them or double-clicking the folder name. If you double-click a folder that doesn't have any subfolder, you will automatically switch to the package view.
+This view will display your archives folder tree structure. You can open folders with either a <kbd>Left Click</kbd> on the arrow next to them or <kbd>Double Left Click</kbd> on the folder name. If you <kbd>Double Left Click</kbd> a folder that doesn't have any subfolder, you will automatically switch to the package view.
 
 ### Packages
-This view will display packages stored under your selected folder. You can extract, export, and save the properties of all game packages no matter their type.
+This view will display packages stored under your selected folder. You can extract, export, and save the properties of all game packages no matter their type. <kbd>Double Left Click</kbd> will extract the selected package and show you all its properties.
 
 ## Property
 In order to see packages' properties, you have at your disposal **up to 25 tabs**. Each tab is cut in half between the text area and the image area, both resizable. 
