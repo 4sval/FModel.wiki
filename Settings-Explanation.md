@@ -39,16 +39,16 @@ These settings are saved as `.json` under `%appdata%/FModel`, so if you're looki
 
 # General
 ## Output Directory
-Contains `.data`, `Backups`, `Exports`, and `Logs`. Each of these is absolutely mandatory for FModel to work and will be created at launch if they don't exist anymore. More generally, the output directory is where package properties will be saved as `.uasset`, `.json`, `.png`, or `.ogg`, but you have the possibility to customize each of them by checking the little square, top right.
+Contains `.data`, `Backups`, `Exports`, and `Logs`. Each of these folders is absolutely mandatory for FModel to work and will be created at launch if they don't exist anymore. More generally, the output directory is where package properties will be saved as `.uasset`, `.json`, `.png`, or `.ogg`, but you have the possibility to customize each of them by checking the little square, top right.
 
 ## Game's Archive Directory
-This is simply where the archives of the game you want to load are. You can also change it under *Directory* > *Selector*.
+This is simply where the archives of the game you want to load are. You can also change this setting under *Directory* > *Selector*.
 
 ## Update Mode
 There are 2 different versions of FModel, `Beta` and `Stable`, and obviously, one gets more updates than the other and gets new features before the other. _Beta_ is the default mode but feel free to switch yours back to _Stable_. However, when reporting issues, YOU MUST BE on _Beta_.
 
 ## Packages Language
-This is the language localized strings embedded in packages will be translated to. There are a bunch of languages available, but them working, all depends on the game you're loading.
+This is the language, localized strings embedded in packages, will be translated to. There are a bunch of languages available, but them working, all depends on the game you're loading.
 
 ## Presets
 ## UE Versions
