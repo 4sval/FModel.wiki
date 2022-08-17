@@ -1,4 +1,6 @@
-You may complain that FModel has too many settings, but *you can't complain it doesn't have enough*. Here you will find explanation for various settings, grouped by their tab, and accessible by clicking on *Settings* at the top left of the main window. Some of these are pretty self-explanatory, so detailed descriptions have been omitted. Please visit the [Discord Server](http://fmodel.app/discord) for additional clarification or explanation.
+You may complain that FModel has too many settings, but *you can't complain it doesn't have enough*.
+
+Here you will find explanation for various settings, grouped by their tab, and accessible by clicking on *Settings* at the top left of the main window. Some of these are pretty self-explanatory, so detailed descriptions have been omitted. Please visit the [Discord Server](http://fmodel.app/discord) for additional clarification or explanation.
 
 These settings are saved as `.json` under `%appdata%/FModel`, so if you're looking to reset them, close FModel and delete the folder.
 
