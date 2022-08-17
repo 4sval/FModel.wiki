@@ -1,7 +1,7 @@
 ## General
 * [Installing FModel](https://github.com/4sval/FModel/wiki/Installing-FModel)
 * [Getting Started](https://github.com/4sval/FModel/wiki/Getting-Started)
-* [Settings Explanation]()
+* [Settings Explanation](https://github.com/4sval/FModel/wiki/Settings-Explanation)
 * [Frequently Asked Questions (FAQ)]()
 
 ## Usage
