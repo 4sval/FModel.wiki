@@ -110,7 +110,7 @@ There is no "Level Viewer" per se. Instead, we use the 3DViewer (3V) to display 
 
 While you can save individual models by <kbd>Right Clicking</kbd> them in the outliner, it is not recommended to save them all and there's currently no way to save the whole world into a single file. But the excellent [BlenderUmap2](https://github.com/MinshuG/BlenderUmap2) exists to port it to Blender.
 
-![FModel_qQ5dAZ40C4](https://user-images.githubusercontent.com/26126862/212443486-4e13621a-33e0-48cc-a129-81742c863a68.png)
+![image](https://user-images.githubusercontent.com/26126862/216181177-ccfecfec-063a-4a8e-b1e1-e4bcba9888f4.png)
 
 ## Console
 A little panel to **display warnings, errors, and other information** about what FModel does in the background. There is much more information in log files but _less is more_, so here you go. If needed, you can close this panel but we do not recommend doing so as you won't be able to see, if any, the cause of issues.
