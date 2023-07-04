@@ -11,7 +11,7 @@ Everyone is welcome to edit and improve the wiki!
 ## Usage
 * [AES Encryption Keys]()
 * [Loading Game Archives]()
-* [Package Translation]()
+* [Package Localization]()
 * [Virtual Paths]()
 
 ## Troubleshooting
