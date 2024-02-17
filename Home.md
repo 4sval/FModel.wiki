@@ -1,5 +1,6 @@
 Everyone is welcome to edit and improve the wiki!
-> :point_right: If you create a page, place it below in its respective place and update the sidebar with the content below.
+> [!IMPORTANT] 
+> If you create a page, place it below in its respective place and update the sidebar with the content below.
 
 ## General
 * [Installing FModel](https://github.com/4sval/FModel/wiki/Installing-FModel)
