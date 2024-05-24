@@ -108,7 +108,7 @@ Coming soon. In the meantime, if one of your package's exports type is a `AnimSe
 ### Level
 There is no "Level Viewer" per se. Instead, we use the 3D Viewer (3V) to display levels. Everything works the same, the only difference is that all models referenced in the level will be loaded and it may take some time. The only supported type is `World`, so if you are expecting to see the 3V pops up, the package you selected simply doesn't have any export type like this. You can also load lighting levels to add lights to your world, you'll have to enable the lights under the World tab though.
 
-While you can save individual models by <kbd>Right Clicking</kbd> them in the outliner, it is not recommended to save them all and there's currently no way to save the whole world into a single file. But the excellent [BlenderUmap2](https://github.com/MinshuG/BlenderUmap2) exists to port it to Blender.
+While you can save individual models by <kbd>Right Clicking</kbd> them in the outliner, it is not recommended to save them all and there's currently no way to save the whole world into a single file. But the excellent [BlenderUmap2](https://www.patreon.com/minshug/posts) exists to port it to Blender.
 
 ![image](https://user-images.githubusercontent.com/26126862/216181177-ccfecfec-063a-4a8e-b1e1-e4bcba9888f4.png)
 
