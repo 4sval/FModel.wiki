@@ -1,5 +1,5 @@
 # Introduction
-FModel is only available for Windows. It can be built from source or downloaded from [Releases](https://github.com/4sval/FModel/releases). We provide a portable x64 executable through a compressed ZIP archive. It has not been tested for x32 machines because it's 2022. Depending on the game you're loading, you might need up to 2GB of free RAM.
+FModel is only available for Windows. It can be built from source or downloaded from [Releases](https://github.com/4sval/FModel/releases). We provide a portable x64 executable through a compressed ZIP archive. It has not been tested for x32 machines because... Depending on the game you're loading, you might need up to 2GB of free RAM.
 
 > [!WARNING] 
 > FModel requires you to have **.NET 8.0 or later installed**. If you don't already have it, you can [download it here](https://dotnet.microsoft.com/download/dotnet/8.0/runtime) and select the **Windows Desktop x64** version.
